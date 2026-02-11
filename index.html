@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shooters Restaurant | Cucina Gourmet & Cocktails</title>
+<meta name="description" content="Shooters Restaurant: cucina gourmet, menu stagionale e cocktail esclusivi. Vieni a trovarci nel cuore della città.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:'Inter', sans-serif; background:#fdfaf7; color:#1a1a1a; scroll-behavior:smooth;}
+.container {width:90%; max-width:1200px; margin:auto;}
+header {position:fixed; width:100%; background:rgba(253,250,247,0.95); backdrop-filter:blur(10px); padding:20px 0; z-index:1000;}
+nav {display:flex; justify-content:space-between; align-items:center;}
+nav a {text-decoration:none; color:#1a1a1a; margin-left:25px; font-weight:500;}
+.hero {height:100vh; background:url('img/restaurant-hero.jpg') center/cover no-repeat; display:flex; align-items:center; justify-content:center; text-align:center; color:white; position:relative;}
+.hero::after {content:''; position:absolute; inset:0; background:rgba(0,0,0,0.5);}
+.hero-content {position:relative; z-index:2;}
+.hero h1 {font-family:'Playfair Display', serif; font-size:3rem; margin-bottom:20px;}
+.hero p {font-size:1.2rem; margin-bottom:30px;}
+.btn {padding:12px 30px; background:white; color:black; border-radius:30px; text-decoration:none; font-weight:600; transition:0.3s;}
+.btn:hover {transform:scale(1.05);}
+section {padding:100px 0;}
+.grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:40px;}
+.card img {width:100%; border-radius:15px; margin-bottom:15px;}
+.card h3 {font-family:'Playfair Display', serif; margin-bottom:10px;}
+.about {text-align:center; max-width:800px; margin:auto;}
+.cta {background:#1a1a1a; color:white; text-align:center;}
+footer {text-align:center; padding:40px 0; background:#111; color:#ccc;}
+.fade {opacity:0; transform:translateY(30px); transition:1s ease;}
+.fade.show {opacity:1; transform:translateY(0);}
+.call-whatsapp {position:fixed; bottom:20px; right:20px; display:flex; flex-direction:column; gap:10px; z-index:999;}
+.call-whatsapp a {background:#c0392b; color:white; padding:12px 18px; border-radius:50px; font-weight:600; text-decoration:none; display:flex; align-items:center; justify-content:center;}
+.call-btn {background:#111; color:white;}
+.review {background:rgba(0,0,0,0.05); padding:20px; border-radius:15px; margin-bottom:20px;}
+h2,h3 {margin-bottom:20px; font-family:'Playfair Display', serif;}
+.hours p {margin-bottom:5px;}
+@media(max-width:768px){.hero h1 {font-size:2.2rem;}}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <h3>Shooters Restaurant</h3>
+      <div>
+        <a href="#specialties">Specialità</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Recensioni</a>
+        <a href="#visit">Contatti</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Cucina Gourmet & Cocktail Esclusivi</h1>
+    <p>Vivi un’esperienza culinaria unica nel cuore della città</p>
+    <a href="#visit" class="btn">Prenota Ora</a>
+  </div>
+</section>
+
+<section id="specialties" class="container fade">
+  <div class="grid">
+    <div class="card">
+      <img src="img/dish1.jpg">
+      <h3>Piatti Gourmet</h3>
+      <p>Ingredienti freschi e di stagione, preparati con cura per offrirti un’esperienza unica.</p>
+    </div>
+    <div class="card">
+      <img src="img/dish2.jpg">
+      <h3>Cocktail Esclusivi</h3>
+      <p>Mixology creativa per accompagnare i tuoi piatti o vivere l’aperitivo in città.</p>
+    </div>
+    <div class="card">
+      <img src="img/dish3.jpg">
+      <h3>Atmosfera Accogliente</h3>
+      <p>Un ambiente elegante e rilassante perfetto per cene romantiche o eventi privati.</p>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="about fade">
+  <h2>Menu Stagionale</h2>
+  <p>Il nostro menu cambia regolarmente per offrire solo il meglio della cucina locale e internazionale.</p>
+</section>
+
+<section id="reviews" class="container fade">
+  <h2>Recensioni Google</h2>
+  <div class="review">
+    <p>"Cibo eccellente e servizio impeccabile. Tornerò sicuramente!" - ⭐⭐⭐⭐⭐</p>
+  </div>
+  <div class="review">
+    <p>"Cocktail fantastici e atmosfera elegante. Consigliato!" - ⭐⭐⭐⭐⭐</p>
+  </div>
+</section>
+
+<section id="hours" class="container fade">
+  <h2>Orari di Apertura</h2>
+  <div class="hours">
+    <p>Lunedì – Venerdì: 12:00 – 23:00</p>
+    <p>Sabato: 12:00 – 00:00</p>
+    <p>Domenica: 12:00 – 22:00</p>
+  </div>
+</section>
+
+<section id="map" class="container fade">
+  <h2>Dove Trovarci</h2>
+  <iframe 
+    src="https://www.google.com/maps?q=Shooters+Restaurant&output=embed"
+    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+  </iframe>
+</section>
+
+<section class="cta fade" id="visit">
+  <h2>Contattaci</h2>
+  <p>Indirizzo del ristorante</p>
+  <p>Telefono: +39 06 1234567</p>
+</section>
+
+<div class="call-whatsapp">
+  <a href="tel:+39061234567" class="call-btn">📞 Chiama Ora</a>
+  <a href="https://wa.me/393XXXXXXXXX" target="_blank">💬 Scrivici su WhatsApp</a>
+</div>
+
+<footer>
+  © 2026 Shooters Restaurant — Tutti i diritti riservati
+</footer>
+
+<script>
+const elements = document.querySelectorAll('.fade');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){entry.target.classList.add('show');}
+  });
+},{threshold:0.2});
+elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
